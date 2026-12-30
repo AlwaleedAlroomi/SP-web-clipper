@@ -1,0 +1,7 @@
+{
+    "manifest_version":3,
+    "name":"SP Web Clipper",
+    "version":"0.1",
+    "action":{"default_popup":"popup.html"},
+    "browser_specific_settings": { "gecko": { "id": "sp-clipper@alwaleed.com" } }
+}
